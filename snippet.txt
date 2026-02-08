@@ -1,0 +1,26 @@
+<model-viewer src="NEW version.glb" ar ar-modes="webxr scene-viewer quick-look" camera-controls tone-mapping="neutral" poster="poster.png" shadow-intensity="1" auto-rotate camera-orbit="142.1deg 88.42deg 0.9018m" field-of-view="30deg">
+    <button class="Hotspot" slot="hotspot-1" data-position="-0.04715991443118456m 0.31893623344010985m -0.16641215727629866m" data-normal="-0.38582307280150857m -0.00020470574385991996m 0.9225727692651459m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Visor</div>
+    </button><button class="Hotspot" slot="hotspot-2" data-position="-0.0946730641282387m 0.348120080575394m -0.24461527076174688m" data-normal="-0.9999919484338823m 0.0040085302992401255m -0.0001864195482422782m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">UI screen</div>
+    </button><button class="Hotspot" slot="hotspot-3" data-position="0.06290139137677334m 0.3577508045839941m -0.18073510148723343m" data-normal="0.5805015361709274m 2.466767804870974e-7m 0.8142591519308411m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Frame</div>
+    </button><button class="Hotspot" slot="hotspot-4" data-position="0.07532784629028304m 0.36128324855842464m -0.2791344440607014m" data-normal="1m 0m 5.551115123125783e-17m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Hook</div>
+    </button><button class="Hotspot" slot="hotspot-5" data-position="-0.02350813788732551m 0.0583057540870941m -0.15377626099736047m" data-normal="-0.10959298454732874m 0.12347001203482535m 0.9862781219646561m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Dock</div>
+    </button><button class="Hotspot" slot="hotspot-6" data-position="-0.044122819233892184m 0.01830840756299447m -0.14633933455820197m" data-normal="-0.27049314107748573m -0.003928827248537713m 0.9627138852984757m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Base</div>
+    </button><button class="Hotspot" slot="hotspot-7" data-position="-0.10202109258159106m 0.13187694078881035m -0.28057609912406356m" data-normal="-0.83141158244407m 0.489213702921513m -0.2634857367139053m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Circle</div>
+    </button>
+    <div class="progress-bar hide" slot="progress-bar">
+        <div class="update-bar"></div>
+    </div>
+    <button slot="ar-button" id="ar-button">
+        View in your space
+    </button>
+    <div id="ar-prompt">
+        <img src="https://modelviewer.dev/shared-assets/icons/hand.png">
+    </div>
+</model-viewer>
